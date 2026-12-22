@@ -1,0 +1,100 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Layout.master.cs" Inherits="OnTapTN.Layout" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Website du lịch</title>
+    <link href="Content/bootstrap.min.css" rel="stylesheet" />
+    <script src="scripts/jquery-3.0.0.min.js"></script>
+    <script src="scripts/popper.min.js"></script>
+    <script src="scripts/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #fff6e5 0%, #ffe4bc 55%, #ffd3d6 100%);
+            min-height: 100vh;
+            color: #5c0b16;
+        }
+
+        .navbar-red-cream {
+            background: linear-gradient(90deg, #8f0018 0%, #d90429 55%, #ff2a4b 100%);
+            border-bottom: 3px solid #ffd58a;
+            box-shadow: 0 6px 18px rgba(184, 0, 31, 0.25);
+        }
+
+        .navbar-red-cream .navbar-brand {
+            color: #fff6e5 !important;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+        }
+
+        .navbar-red-cream .nav-link {
+            color: #ffe8c2 !important;
+            font-weight: 600;
+            border-radius: 8px;
+            padding: 6px 14px !important;
+            margin-right: 6px;
+            transition: all 0.2s ease;
+        }
+
+        .navbar-red-cream .nav-link:hover,
+        .navbar-red-cream .nav-link:focus {
+            background-color: #fff6e5;
+            color: #b8001f !important;
+        }
+
+        .main-shell {
+            padding: 24px 15px;
+            min-height: 600px;
+        }
+
+        .footer-red-cream {
+            background: linear-gradient(90deg, #b8001f 0%, #e63946 100%);
+            color: #fff7e6;
+            border-top: 3px solid #ffd58a;
+            border-radius: 12px 12px 0 0;
+            box-shadow: 0 -6px 18px rgba(184, 0, 31, 0.16);
+        }
+
+        .footer-red-cream b {
+            color: #ffe3b3;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <nav class="navbar navbar-expand-md navbar-dark navbar-red-cream">
+            <div class="container">
+                <a class="navbar-brand" href="QTTour.aspx">Website du lịch</a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar"
+                    aria-controls="collapsibleNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="QTTour.aspx">Quản Trị Tour</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="ThemTour.aspx">Thêm Tour</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container main-shell">
+            <asp:ContentPlaceHolder ID="NoiDung" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <footer class="container">
+            <div class="footer-red-cream text-center py-3 px-4 mb-3">
+                <b>Họ Tên:</b> Nguyễn Thái Hưng &nbsp;|&nbsp; <b>MSSV:</b> 2521160001
+            </div>
+        </footer>
+    </form>
+</body>
+</html>
