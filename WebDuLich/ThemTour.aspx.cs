@@ -38,8 +38,25 @@ namespace WebDuLich
             dsDuLich.InsertParameters["Dongia"].DefaultValue = txtDonGia.Text;
             dsDuLich.InsertParameters["Hinh"].DefaultValue = tenFile;
 
-            dsDuLich.Insert();
-            Response.Redirect("QTTour.aspx");
+     
+            if (dsDuLich.Insert() > 0)
+            {
+                ClientScript.RegisterStartupScript(
+    this.GetType(),
+    "Success",
+    "Swal.fire({ icon: 'success', title: 'Thành công', text: 'Thêm thành công!' });",
+    true);
+            }
+            else
+            {
+                ClientScript.RegisterStartupScript(
+    this.GetType(),
+    "Error",
+    "Swal.fire({ icon: 'error', title: 'Thất bại', text: 'Thêm thất bại!' });",
+    true
+);
+            }
+               
         }
 
        

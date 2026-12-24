@@ -19,5 +19,33 @@ namespace WebDuLich
         {
             GridView1.DataBind();
         }
+
+        protected void GridView1_RowDeleted(object sender, GridViewDeletedEventArgs e)
+        {
+
+            if (e.AffectedRows > 0)
+            {
+                ClientScript.RegisterStartupScript(
+                    this.GetType(),
+                    "DeleteSuccess",
+                    "Swal.fire({ icon: 'success', title: 'Thành công', text: 'Xóa tour thành công!' });",
+                    true
+                );
+            }
+        }
+        protected void GridView1_RowUpdated(object sender, GridViewUpdatedEventArgs e)
+        {
+
+            if (e.AffectedRows > 0)
+            {
+                ClientScript.RegisterStartupScript(
+                    this.GetType(),
+                    "UpdateSuccess",
+                    "Swal.fire({ icon: 'success', title: 'Thành công', text: 'Sửa tour thành công!' });",
+                    true
+                );
+            }
+        }
+
     }
 }

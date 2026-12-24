@@ -1,0 +1,268 @@
+﻿body {
+    background: linear-gradient(135deg, #fff6e5 0%, #ffe4bc 55%, #ffd3d6 100%);
+    min-height: 100vh;
+    color: #5c0b16;
+}
+
+.navbar-red-cream {
+    background: linear-gradient(90deg, #8f0018 0%, #d90429 55%, #ff2a4b 100%);
+    border-bottom: 3px solid #ffd58a;
+    box-shadow: 0 6px 18px rgba(184, 0, 31, 0.25);
+}
+
+    .navbar-red-cream .navbar-brand {
+        color: #fff6e5 !important;
+        font-weight: 800;
+        letter-spacing: 0.4px;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+    }
+
+    .navbar-red-cream .nav-link {
+        color: #ffe8c2 !important;
+        font-weight: 600;
+        border-radius: 8px;
+        padding: 6px 14px !important;
+        margin-right: 6px;
+        transition: all 0.2s ease;
+    }
+
+        .navbar-red-cream .nav-link:hover,
+        .navbar-red-cream .nav-link:focus {
+            background-color: #fff6e5;
+            color: #b8001f !important;
+        }
+
+.main-shell {
+    padding: 24px 15px;
+    min-height: 600px;
+}
+
+.footer-red-cream {
+    background: linear-gradient(90deg, #b8001f 0%, #e63946 100%);
+    color: #fff7e6;
+    border-top: 3px solid #ffd58a;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 -6px 18px rgba(184, 0, 31, 0.16);
+}
+
+    .footer-red-cream b {
+        color: #ffe3b3;
+    }
+.add-tour-card {
+    background: linear-gradient(180deg, #fff8eb 0%, #ffefd2 100%);
+    border: 2px solid #e63946;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(217, 4, 41, 0.18);
+}
+
+.add-tour-header {
+    background: linear-gradient(90deg, #8f0018 0%, #d90429 55%, #ef233c 100%);
+    color: #fff7e6;
+    padding: 14px 22px;
+    border-bottom: 3px solid #ffd58a;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    font-size: 1.05rem;
+}
+
+.add-tour-body {
+    padding: 24px;
+    background-color: #fffaf0;
+}
+
+.add-tour-label {
+    color: #8f0018;
+    font-weight: 700;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.tour-input.form-control,
+.tour-input.custom-select {
+    background-color: #fffdf8;
+    border: 2px solid #e63946;
+    color: #5c0b16;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+    .tour-input.form-control:focus,
+    .tour-input.custom-select:focus {
+        border-color: #9b001a;
+        box-shadow: 0 0 0 0.22rem rgba(230, 57, 70, 0.25);
+        background-color: #ffffff;
+    }
+
+.tour-file-box {
+    background: linear-gradient(180deg, #fff6e5 0%, #ffe6be 100%);
+    border: 2px dashed #d90429;
+    border-radius: 10px;
+    padding: 12px 14px;
+}
+
+.btn-add-tour {
+    background: linear-gradient(135deg, #ff1e42 0%, #b8001f 100%);
+    border: 1px solid #8f0018;
+    color: #fff8eb;
+    font-weight: 700;
+    padding: 9px 26px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(184, 0, 31, 0.25);
+    transition: all 0.2s ease;
+}
+
+    .btn-add-tour:hover {
+        background: linear-gradient(135deg, #e00b2d 0%, #7d0015 100%);
+        color: #ffffff;
+    }
+
+.btn-back-tour {
+    background-color: #ffe3b3;
+    border: 1px solid #c90022;
+    color: #8f0018;
+    font-weight: 700;
+    padding: 9px 20px;
+    border-radius: 8px;
+}
+
+    .btn-back-tour:hover {
+        background-color: #ffd085;
+        color: #5c0b16;
+    }
+
+.tour-page {
+    background: linear-gradient(180deg, #fff8eb 0%, #ffefd2 100%);
+    border: 2px solid #e63946;
+    border-radius: 14px;
+    box-shadow: 0 10px 28px rgba(217, 4, 41, 0.16);
+}
+
+.tour-title {
+    color: #b8001f;
+    text-shadow: 0 1px 0 #fff5e1;
+    letter-spacing: 0.3px;
+}
+
+.tour-search-box .form-control {
+    background-color: #fffdf8;
+    border: 2px solid #e63946;
+    color: #5c0b16;
+    font-weight: 500;
+}
+
+    .tour-search-box .form-control:focus {
+        border-color: #9b001a;
+        box-shadow: 0 0 0 0.22rem rgba(230, 57, 70, 0.28);
+    }
+
+.btn-red-pop {
+    background: linear-gradient(135deg, #ff1e42 0%, #b8001f 100%);
+    border: 1px solid #8f0018;
+    color: #fff8eb;
+    font-weight: 600;
+}
+
+    .btn-red-pop:hover {
+        background: linear-gradient(135deg, #e00b2d 0%, #7d0015 100%);
+        color: #ffffff;
+    }
+
+.tour-card-wrap {
+    background-color: #fffaf0;
+    border: 2px solid #e63946;
+    border-radius: 12px;
+}
+
+.tour-grid thead th {
+    background: linear-gradient(90deg, #c90022 0%, #ef233c 100%) !important;
+    color: #fff7e6 !important;
+    border-color: #9b001a !important;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.4px;
+}
+
+.tour-grid tbody tr {
+    background-color: #fff9ec;
+}
+
+    .tour-grid tbody tr:nth-child(even) {
+        background-color: #ffe9c7;
+    }
+
+    .tour-grid tbody tr:hover {
+        background-color: #ffd5d8 !important;
+    }
+
+.tour-grid td,
+.tour-grid th {
+    border-color: #f0a8a8 !important;
+}
+
+.tour-grid img {
+    width: 156px;
+    height: 98px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid #d90429;
+    background-color: #fff8eb;
+}
+
+.btn-cream-edit {
+    background-color: #ffe3b3;
+    border: 1px solid #c90022;
+    color: #8f0018;
+    font-weight: 600;
+}
+
+    .btn-cream-edit:hover {
+        background-color: #ffd085;
+        color: #5c0b16;
+    }
+
+.btn-crimson-del {
+    background-color: #c90022;
+    border: 1px solid #7d0015;
+    color: #fff8eb;
+    font-weight: 600;
+}
+
+    .btn-crimson-del:hover {
+        background-color: #8f0018;
+        color: #ffffff;
+    }
+.tour-filter-box {
+    background: #fff8ee;
+    border: 1px solid #f0c69f;
+    border-radius: 12px;
+    padding: 14px 18px;
+}
+
+.tour-card {
+    border: 1px solid #f2cfc2;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(143, 0, 24, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .tour-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(143, 0, 24, 0.14);
+    }
+
+.tour-card-img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+}
+
+.tour-price {
+    color: #b8001f;
+    font-weight: 700;
+    white-space: nowrap;
+}
+    

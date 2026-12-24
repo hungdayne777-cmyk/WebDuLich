@@ -13,5 +13,10 @@ namespace WebDuLich
         {
 
         }
+
+        protected void btnXemTour_Click(object sender, EventArgs e)
+        {
+            lvTour.DataBind();
+        }
     }
 }

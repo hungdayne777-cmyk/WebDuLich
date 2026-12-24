@@ -9,58 +9,9 @@
     <script src="scripts/jquery-3.0.0.min.js"></script>
     <script src="scripts/popper.min.js"></script>
     <script src="scripts/bootstrap.bundle.min.js"></script>
-    <style>
-        body {
-            background: linear-gradient(135deg, #fff6e5 0%, #ffe4bc 55%, #ffd3d6 100%);
-            min-height: 100vh;
-            color: #5c0b16;
-        }
+    <link href="Content/site.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-        .navbar-red-cream {
-            background: linear-gradient(90deg, #8f0018 0%, #d90429 55%, #ff2a4b 100%);
-            border-bottom: 3px solid #ffd58a;
-            box-shadow: 0 6px 18px rgba(184, 0, 31, 0.25);
-        }
-
-        .navbar-red-cream .navbar-brand {
-            color: #fff6e5 !important;
-            font-weight: 800;
-            letter-spacing: 0.4px;
-            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
-        }
-
-        .navbar-red-cream .nav-link {
-            color: #ffe8c2 !important;
-            font-weight: 600;
-            border-radius: 8px;
-            padding: 6px 14px !important;
-            margin-right: 6px;
-            transition: all 0.2s ease;
-        }
-
-        .navbar-red-cream .nav-link:hover,
-        .navbar-red-cream .nav-link:focus {
-            background-color: #fff6e5;
-            color: #b8001f !important;
-        }
-
-        .main-shell {
-            padding: 24px 15px;
-            min-height: 600px;
-        }
-
-        .footer-red-cream {
-            background: linear-gradient(90deg, #b8001f 0%, #e63946 100%);
-            color: #fff7e6;
-            border-top: 3px solid #ffd58a;
-            border-radius: 12px 12px 0 0;
-            box-shadow: 0 -6px 18px rgba(184, 0, 31, 0.16);
-        }
-
-        .footer-red-cream b {
-            color: #ffe3b3;
-        }
-    </style>
 </head>
 <body>
     <form id="form1" runat="server">
@@ -79,6 +30,9 @@
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="ThemTour.aspx">Thêm Tour</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="XemTour.aspx">Xem Tour</a>
                         </li>
                     </ul>
                 </div>

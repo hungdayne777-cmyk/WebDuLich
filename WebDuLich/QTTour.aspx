@@ -1,109 +1,7 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Layout.Master" AutoEventWireup="true" CodeBehind="QTTour.aspx.cs" Inherits="WebDuLich.QTTour" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="NoiDung" runat="server">
-    <style>
-        .tour-page {
-            background: linear-gradient(180deg, #fff8eb 0%, #ffefd2 100%);
-            border: 2px solid #e63946;
-            border-radius: 14px;
-            box-shadow: 0 10px 28px rgba(217, 4, 41, 0.16);
-        }
 
-        .tour-title {
-            color: #b8001f;
-            text-shadow: 0 1px 0 #fff5e1;
-            letter-spacing: 0.3px;
-        }
-
-        .tour-search-box .form-control {
-            background-color: #fffdf8;
-            border: 2px solid #e63946;
-            color: #5c0b16;
-            font-weight: 500;
-        }
-
-        .tour-search-box .form-control:focus {
-            border-color: #9b001a;
-            box-shadow: 0 0 0 0.22rem rgba(230, 57, 70, 0.28);
-        }
-
-        .btn-red-pop {
-            background: linear-gradient(135deg, #ff1e42 0%, #b8001f 100%);
-            border: 1px solid #8f0018;
-            color: #fff8eb;
-            font-weight: 600;
-        }
-
-        .btn-red-pop:hover {
-            background: linear-gradient(135deg, #e00b2d 0%, #7d0015 100%);
-            color: #ffffff;
-        }
-
-        .tour-card-wrap {
-            background-color: #fffaf0;
-            border: 2px solid #e63946;
-            border-radius: 12px;
-        }
-
-        .tour-grid thead th {
-            background: linear-gradient(90deg, #c90022 0%, #ef233c 100%) !important;
-            color: #fff7e6 !important;
-            border-color: #9b001a !important;
-            text-transform: uppercase;
-            font-size: 0.85rem;
-            letter-spacing: 0.4px;
-        }
-
-        .tour-grid tbody tr {
-            background-color: #fff9ec;
-        }
-
-        .tour-grid tbody tr:nth-child(even) {
-            background-color: #ffe9c7;
-        }
-
-        .tour-grid tbody tr:hover {
-            background-color: #ffd5d8 !important;
-        }
-
-        .tour-grid td,
-        .tour-grid th {
-            border-color: #f0a8a8 !important;
-        }
-
-        .tour-grid img {
-            width: 156px;
-            height: 98px;
-            object-fit: cover;
-            border-radius: 8px;
-            border: 3px solid #d90429;
-            background-color: #fff8eb;
-        }
-
-        .btn-cream-edit {
-            background-color: #ffe3b3;
-            border: 1px solid #c90022;
-            color: #8f0018;
-            font-weight: 600;
-        }
-
-        .btn-cream-edit:hover {
-            background-color: #ffd085;
-            color: #5c0b16;
-        }
-
-        .btn-crimson-del {
-            background-color: #c90022;
-            border: 1px solid #7d0015;
-            color: #fff8eb;
-            font-weight: 600;
-        }
-
-        .btn-crimson-del:hover {
-            background-color: #8f0018;
-            color: #ffffff;
-        }
-    </style>
 
     <div class="container py-4">
         <div class="tour-page p-4">
@@ -128,9 +26,11 @@
                     DataSourceID="dsDuLich"
                     EmptyDataText="Không tìm thấy tour nào."
                     CssClass="table table-bordered align-middle mb-0 tour-grid"
-                    GridLines="None">
+                    GridLines="None" AllowPaging="True" PageSize="5"
+                     OnRowUpdated="GridView1_RowUpdated"
+                    OnRowDeleted="GridView1_RowDeleted">
                     <Columns>
-                        <asp:BoundField DataField="TenTour" HeaderText="Tên Tour" SortExpression="TenTour">
+                        <asp:BoundField DataField="TenTour" HeaderText="Tên Tour" SortExpression="TenTour" ReadOnly="True">
                             <ItemStyle CssClass="fw-semibold" Width="220px" ForeColor="#6b0816" />
                         </asp:BoundField>
 
@@ -185,7 +85,7 @@
                 SelectCommand="SELECT [MaTour], [TenTour], [ChuongTrinh], [Songay], [Dongia], [MDD], [Hinh] FROM [Tour] WHERE (@TenTour IS NULL OR @TenTour = '' OR [TenTour] LIKE N'%' + @TenTour + N'%')"
                 DeleteCommand="DELETE FROM [Tour] WHERE [MaTour] = @MaTour"
                 InsertCommand="INSERT INTO [Tour] ([TenTour], [ChuongTrinh], [Songay], [Dongia], [MDD], [Hinh]) VALUES (@TenTour, @ChuongTrinh, @Songay, @Dongia, @MDD, @Hinh)"
-                UpdateCommand="UPDATE [Tour] SET [TenTour] = @TenTour, [Dongia] = @Dongia, [Songay] = @Songay WHERE [MaTour] = @MaTour">
+                UpdateCommand="UPDATE [Tour] SET  [Dongia] = @Dongia, [Songay] = @Songay WHERE [MaTour] = @MaTour">
                 <SelectParameters>
                     <asp:ControlParameter ControlID="txtTim" Name="TenTour" PropertyName="Text" Type="String" ConvertEmptyStringToNull="false" />
                 </SelectParameters>
